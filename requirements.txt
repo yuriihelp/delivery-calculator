@@ -1,3 +1,7 @@
+# =============================================================================
+# China Together Delivery System - Dependencies
+# =============================================================================
+
 # Telegram Bot
 aiogram==3.3.0
 python-dotenv==1.0.0
@@ -5,17 +9,57 @@ python-dotenv==1.0.0
 # Web Framework
 Flask==3.0.0
 Flask-CORS==4.0.0
+Werkzeug==3.0.1
 
 # Database
 psycopg2-binary==2.9.9
 
-# Other
+# HTTP Client
 aiohttp==3.9.1
 certifi==2023.11.17
+requests==2.31.0
 
+# Date & Time
 pytz==2023.3
+
+# Templating
 Jinja2==3.1.2
 MarkupSafe==2.1.3
+
+# Security
+bcrypt==4.1.2
+cryptography==41.0.7
 itsdangerous==2.1.2
+
+# Data Processing
+pandas==2.1.4
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# PDF Generation
+reportlab==4.0.9
+Pillow==10.2.0
+
+# Validation
+marshmallow==3.20.1
+email-validator==2.1.0
+
+# Utilities
 click==8.1.7
 blinker==1.6.3
+python-slugify==8.0.1
+
+# Logging
+python-json-logger==2.0.7
+
+# Rate Limiting (опционально)
+Flask-Limiter==3.5.0
+
+# Monitoring (опционально)
+sentry-sdk[flask]==1.39.1
+
+# Production Server
+gunicorn==21.2.0
+
+# System Monitoring
+psutil==5.9.7
